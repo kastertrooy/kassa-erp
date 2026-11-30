@@ -380,7 +380,7 @@
               <span data-i18n="products.custom_unit"></span>
               <input name="custom_unit" maxlength="32">
             </label>
-            <label><span data-i18n="products.base_price"></span><input name="base_price" type="number" min="0" step="1" required></label>
+            <label><span data-i18n="products.base_price"></span><input name="base_price" type="text" inputmode="decimal" autocomplete="off" required></label>
             <button type="submit" data-i18n="products.create"></button>
           </form>
           <section id="product-import-panel" class="product-import-panel" hidden>
@@ -614,7 +614,7 @@
         <p id="price-product-name"></p>
         <label>
           <span data-i18n="products.base_price"></span>
-          <input id="price-value" name="base_price" type="number" min="0" step="1" required>
+          <input id="price-value" name="base_price" type="text" inputmode="decimal" autocomplete="off" required>
         </label>
         <div class="dialog-actions">
           <button id="price-cancel" type="button" class="button-secondary" data-i18n="common.cancel"></button>

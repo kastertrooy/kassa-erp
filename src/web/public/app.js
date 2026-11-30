@@ -233,7 +233,7 @@ const translations = {
     'products.unit': 'Единица учёта',
     'products.add_custom_unit': 'Добавить свою единицу…',
     'products.custom_unit': 'Новая единица учёта',
-    'products.base_price': 'Базовая цена, тийин',
+    'products.base_price': 'Базовая цена, сум',
     'products.create': 'Добавить товар',
     'products.empty': 'Товаров пока нет',
     'products.columns': 'Артикул,Товар,Единица,Цена,Статус,Действие',
@@ -311,12 +311,12 @@ const translations = {
     'sales.customer': 'Клиент (необязательно)',
     'sales.no_customer': 'Без клиента',
     'sales.cart': 'Корзина',
-    'sales.cart_columns': 'Товар,Количество,Цена,Ручная скидка (б.п.),Сумма,Действие',
+    'sales.cart_columns': 'Товар,Количество,Цена,Ручная скидка (%),Сумма,Действие',
     'sales.remove': 'Убрать',
     'sales.manual_discount': 'Ручная скидка в базисных пунктах',
     'sales.check_discount': 'Скидка на чек',
     'sales.discount_percent': 'Процент',
-    'sales.discount_amount': 'Сумма в тийинах',
+    'sales.discount_amount': 'Сумма скидки, сум',
     'sales.payments': 'Оплата',
     'sales.payment_amount': 'Оплачиваемая сумма в сумах',
     'sales.tendered': 'Получено наличными в сумах',
@@ -464,7 +464,7 @@ const translations = {
     'stocktake.cancel': 'Отменить',
     'stocktake.columns': 'Номер,Склад,Режим,Статус,Начата',
     'stocktake.lines': 'Товар,Системный остаток,Фактический остаток,Резерв,Себестоимость вручную',
-    'stocktake.manual_cost': 'Себестоимость, тийин за единицу',
+    'stocktake.manual_cost': 'Себестоимость, сум за единицу',
     'stocktake.reservations': 'Активные резервы',
     'stocktake.reduce_reservation': 'Уменьшить / освободить',
     'stocktake.complete_confirm': 'Сохранить фактические количества и завершить инвентаризацию?',
@@ -547,7 +547,7 @@ const translations = {
     'purchases.add_line': 'Добавить строку',
     'purchases.product': 'Товар',
     'purchases.qty': 'Количество',
-    'purchases.unit_cost': 'Закупочная цена, тийин за единицу',
+    'purchases.unit_cost': 'Закупочная цена, сум за единицу',
     'purchases.remove_line': 'Убрать',
     'purchases.note': 'Примечание',
     'purchases.submit': 'Провести приход',
@@ -639,13 +639,13 @@ const translations = {
     'validation.invalid_warehouse': 'Выберите активный склад.',
     'validation.invalid_product_or_warehouse': 'Выберите активный товар и склад одного филиала.',
     'validation.invalid_quantity': 'Количество должно быть положительным числом с точностью до 0,001.',
-    'validation.invalid_unit_cost': 'Цена закупки должна быть целым числом тийинов не меньше нуля.',
+    'validation.invalid_unit_cost': 'Введите закупочную цену в сумах, например 15000 или 15000,50.',
     'validation.invalid_total': 'Итоговая стоимость слишком велика.',
     'validation.invalid_supplier': 'Название поставщика слишком длинное.',
     'validation.invalid_note': 'Примечание слишком длинное.',
     'validation.invalid_limit': 'Недопустимый лимит строк.',
     'validation.invalid_offset': 'Недопустимая позиция страницы.',
-    'validation.invalid_unit_price': 'Цена должна быть целым числом тийинов не меньше нуля.',
+    'validation.invalid_unit_price': 'Введите цену в сумах, например 15000 или 15000,50.',
     'validation.invalid_discount': 'Проверьте параметры скидки.',
     'validation.invalid_payment_amount': 'Введите сумму в сумах с точностью до тийина.',
     'validation.invalid_payments': 'Проверьте способы и суммы оплаты.',
@@ -663,7 +663,7 @@ const translations = {
     'debt.idempotency_conflict': 'Ключ запроса уже использован для другой операции.',
     'debt.forgive_exceeds_balance': 'Сумма прощения превышает остаток выбранного чека.',
     'debt.admin_required': 'Прощать долг может только администратор.',
-    'cash.invalid_amount': 'Введите положительную сумму в тийинах.',
+    'cash.invalid_amount': 'Введите положительную сумму в сумах.',
     'cash.invalid_operation': 'Выберите допустимую кассовую операцию.',
     'cash.invalid_category': 'Проверьте категорию расхода.',
     'cash.category_required': 'Для расхода укажите категорию.',
@@ -781,8 +781,8 @@ const translations = {
     'validation.unknown_page': 'Неизвестная страница.',
     'validation.invalid_page_permissions': 'Неверный список прав на страницы.',
     'validation.invalid_warehouses': 'Неверный список складов.',
-    'permission.discount_check_limit_bp': 'Лимит скидки на чек (б.п.)',
-    'permission.discount_manual_limit_bp': 'Лимит ручной скидки (б.п.)',
+    'permission.discount_check_limit_bp': 'Лимит скидки на чек, %',
+    'permission.discount_manual_limit_bp': 'Лимит ручной скидки, %',
     'auth.invalid_credentials': 'Неверный логин или пароль.',
     'auth.required': 'Сначала войдите в систему.',
     'auth.session_expired': 'Сессия завершена. Войдите снова.',
@@ -1064,7 +1064,7 @@ const translations = {
     'products.unit': 'Hisob birligi',
     'products.add_custom_unit': 'Yangi hisob birligini qo‘shish…',
     'products.custom_unit': 'Yangi hisob birligi',
-    'products.base_price': 'Asosiy narx, tiyin',
+    'products.base_price': 'Asosiy narx, so‘m',
     'products.create': 'Tovar qo‘shish',
     'products.empty': 'Hozircha tovar yo‘q',
     'products.columns': 'Artikul,Tovar,Birlik,Narx,Holat,Amal',
@@ -1142,12 +1142,12 @@ const translations = {
     'sales.customer': 'Mijoz (ixtiyoriy)',
     'sales.no_customer': 'Mijozsiz',
     'sales.cart': 'Savat',
-    'sales.cart_columns': 'Tovar,Miqdor,Narx,Qo‘lda chegirma (b.p.),Summa,Amal',
+    'sales.cart_columns': 'Tovar,Miqdor,Narx,Qo‘lda chegirma (%),Summa,Amal',
     'sales.remove': 'Olib tashlash',
     'sales.manual_discount': 'Bazis punktlarida qo‘lda chegirma',
     'sales.check_discount': 'Chek uchun chegirma',
     'sales.discount_percent': 'Foiz',
-    'sales.discount_amount': 'Tiyindagi summa',
+    'sales.discount_amount': 'Chegirma summasi, so‘m',
     'sales.payments': 'To‘lov',
     'sales.payment_amount': 'So‘mda to‘lanadigan summa',
     'sales.tendered': 'Naqd olingan summa (so‘m)',
@@ -1295,7 +1295,7 @@ const translations = {
     'stocktake.cancel': 'Bekor qilish',
     'stocktake.columns': 'Raqam,Ombor,Tur,Holat,Boshlangan',
     'stocktake.lines': 'Tovar,Tizim qoldig‘i,Haqiqiy qoldiq,Rezerv,Qo‘lda tannarx',
-    'stocktake.manual_cost': 'Tannarx, birligi uchun tiyin',
+    'stocktake.manual_cost': 'Tannarx, birligi uchun so‘m',
     'stocktake.reservations': 'Faol rezervlar',
     'stocktake.reduce_reservation': 'Kamaytirish / bo‘shatish',
     'stocktake.complete_confirm': 'Haqiqiy miqdorlarni saqlab, inventarizatsiya yakunlansinmi?',
@@ -1378,7 +1378,7 @@ const translations = {
     'purchases.add_line': 'Qator qo‘shish',
     'purchases.product': 'Tovar',
     'purchases.qty': 'Miqdor',
-    'purchases.unit_cost': 'Xarid narxi, birligi uchun tiyin',
+    'purchases.unit_cost': 'Xarid narxi, birligi uchun so‘m',
     'purchases.remove_line': 'Olib tashlash',
     'purchases.note': 'Izoh',
     'purchases.submit': 'Kirimni rasmiylashtirish',
@@ -1470,13 +1470,13 @@ const translations = {
     'validation.invalid_warehouse': 'Faol omborni tanlang.',
     'validation.invalid_product_or_warehouse': 'Faol tovar va bir filialdagi omborni tanlang.',
     'validation.invalid_quantity': 'Miqdor musbat va 0,001 aniqlikda bo‘lishi kerak.',
-    'validation.invalid_unit_cost': 'Xarid narxi butun tiyinlarda va manfiy bo‘lmasligi kerak.',
+    'validation.invalid_unit_cost': 'Xarid narxini so‘mda kiriting, masalan 15000 yoki 15000,50.',
     'validation.invalid_total': 'Umumiy summa juda katta.',
     'validation.invalid_supplier': 'Yetkazib beruvchi nomi juda uzun.',
     'validation.invalid_note': 'Izoh juda uzun.',
     'validation.invalid_limit': 'Qatorlar soni noto‘g‘ri.',
     'validation.invalid_offset': 'Sahifa o‘rni noto‘g‘ri.',
-    'validation.invalid_unit_price': 'Narx butun tiyinlarda va manfiy bo‘lmasligi kerak.',
+    'validation.invalid_unit_price': 'Narxni so‘mda kiriting, masalan 15000 yoki 15000,50.',
     'validation.invalid_discount': 'Chegirma parametrlarini tekshiring.',
     'validation.invalid_payment_amount': 'Summani so‘mda tiyingacha aniqlik bilan kiriting.',
     'validation.invalid_payments': 'To‘lov usullari va summalarini tekshiring.',
@@ -1494,7 +1494,7 @@ const translations = {
     'debt.idempotency_conflict': 'So‘rov kaliti boshqa amal uchun ishlatilgan.',
     'debt.forgive_exceeds_balance': 'Kechirish summasi chek qoldig‘idan oshib ketdi.',
     'debt.admin_required': 'Qarzni faqat administrator kechirishi mumkin.',
-    'cash.invalid_amount': 'Tiyinlarda musbat summa kiriting.',
+    'cash.invalid_amount': 'So‘mda musbat summa kiriting.',
     'cash.invalid_operation': 'Kassa amalini tanlang.',
     'cash.invalid_category': 'Xarajat toifasini tekshiring.',
     'cash.category_required': 'Xarajat uchun toifani kiriting.',
@@ -1612,8 +1612,8 @@ const translations = {
     'validation.unknown_page': 'Noma’lum sahifa.',
     'validation.invalid_page_permissions': 'Sahifa ruxsatlari ro‘yxati noto‘g‘ri.',
     'validation.invalid_warehouses': 'Omborlar ro‘yxati noto‘g‘ri.',
-    'permission.discount_check_limit_bp': 'Chek chegirmasi limiti (bazis punkt)',
-    'permission.discount_manual_limit_bp': 'Qo‘lda chegirma limiti (bazis punkt)',
+    'permission.discount_check_limit_bp': 'Chek chegirmasi limiti, %',
+    'permission.discount_manual_limit_bp': 'Qo‘lda chegirma limiti, %',
     'auth.invalid_credentials': 'Login yoki parol noto‘g‘ri.',
     'auth.required': 'Avval tizimga kiring.',
     'auth.session_expired': 'Seans tugadi. Qayta kiring.',
@@ -2871,7 +2871,7 @@ function openPriceDialog(productId) {
   if (!product || !edit) return;
   editingProductId = productId;
   $('#price-product-name').textContent = product.cells[0].textContent + ' — ' + product.cells[1].textContent;
-  $('#price-value').value = edit.dataset.basePrice;
+  $('#price-value').value = tiyinToMoneyInput(edit.dataset.basePrice);
   $('#price-dialog').showModal();
   $('#price-value').focus();
   $('#price-value').select();
@@ -2885,7 +2885,7 @@ async function saveProductPrice(event) {
   try {
     await api(`/api/references/products/${encodeURIComponent(editingProductId)}/price`, {
       method: 'PATCH',
-      body: JSON.stringify({ base_price: Number($('#price-value').value) }),
+      body: JSON.stringify({ base_price: moneyTextToTiyin($('#price-value').value, 'validation.invalid_unit_price') }),
     });
     $('#price-dialog').close();
     editingProductId = null;
@@ -3248,12 +3248,11 @@ function renderStocktakeDetail(reservations) {
     row.append(title, system, count, reserved);
     if (state.user?.role === 'admin' && active) {
       const cost = document.createElement('input');
-      cost.type = 'number';
-      cost.min = '0';
-      cost.step = '1';
+      setMoneyInputAttributes(cost);
       cost.placeholder = t('stocktake.manual_cost');
+      cost.setAttribute('aria-label', t('stocktake.manual_cost'));
       cost.dataset.stocktakeCost = line.productId;
-      cost.value = line.manualUnitCost == null ? '' : String(line.manualUnitCost);
+      cost.value = line.manualUnitCost == null ? '' : tiyinToMoneyInput(line.manualUnitCost);
       row.append(cost);
     }
     container.append(row);
@@ -3301,14 +3300,20 @@ async function reduceReservation(id, qty) {
 
 async function saveStocktakeCounts() {
   if (!state.selectedStocktakeId) return false;
-  const lines = [...document.querySelectorAll('#stocktake-lines [data-stocktake-count]')]
-    .filter((input) => input.value.trim() !== '')
-    .map((input) => {
-      const line = { productId: input.dataset.stocktakeCount, qtyCounted: input.value };
-      const cost = document.querySelector(`#stocktake-lines [data-stocktake-cost="${CSS.escape(line.productId)}"]`);
-      if (cost?.value.trim()) line.manualUnitCost = Number(cost.value);
-      return line;
-    });
+  let lines;
+  try {
+    lines = [...document.querySelectorAll('#stocktake-lines [data-stocktake-count]')]
+      .filter((input) => input.value.trim() !== '')
+      .map((input) => {
+        const line = { productId: input.dataset.stocktakeCount, qtyCounted: input.value };
+        const cost = document.querySelector(`#stocktake-lines [data-stocktake-cost="${CSS.escape(line.productId)}"]`);
+        if (cost?.value.trim()) line.manualUnitCost = moneyTextToTiyin(cost.value, 'validation.invalid_unit_cost');
+        return line;
+      });
+  } catch (error) {
+    message(error.message, 'error');
+    return false;
+  }
   try {
     const detail = await api(`/api/stocktakes/${encodeURIComponent(state.selectedStocktakeId)}/counts`, {
       method: 'POST',
@@ -4164,13 +4169,38 @@ function formatMoney(value) {
   return `${negative ? '−' : ''}${grouped}${fraction} ${t('money.currency')}`;
 }
 
-function moneyTextToTiyin(value) {
-  const normalized = value.replace(/[\s\u00a0\u202f]/g, '').replace(',', '.');
+// Пользователь вводит суммы в сумах («15000», «15 000,50»); на сервер уходят целые тийины.
+function moneyTextToTiyin(value, errorKey = 'validation.invalid_payment_amount') {
+  const normalized = String(value).replace(/[\s\u00a0\u202f]/g, '').replace(',', '.');
   const match = /^(\d+)(?:\.(\d{1,2}))?$/.exec(normalized);
-  if (!match) throw new Error('validation.invalid_payment_amount');
+  if (!match) throw new Error(errorKey);
   const amount = BigInt(match[1]) * 100n + BigInt((match[2] ?? '').padEnd(2, '0') || '0');
-  if (amount > BigInt(Number.MAX_SAFE_INTEGER)) throw new Error('validation.invalid_payment_amount');
+  if (amount > BigInt(Number.MAX_SAFE_INTEGER)) throw new Error(errorKey);
   return Number(amount);
+}
+
+// Тийины → текст для поля ввода в сумах: 1500050 → «15000,50», 1500000 → «15000».
+function tiyinToMoneyInput(value) {
+  if (value === null || value === undefined || value === '') return '';
+  const amount = Number(value);
+  const sums = Math.floor(amount / 100);
+  const tiyin = amount % 100;
+  return tiyin ? `${sums},${String(tiyin).padStart(2, '0')}` : String(sums);
+}
+
+// Базисные пункты → проценты для поля ввода: 525 → «5,25», 500 → «5».
+function basisPointsToPercentInput(value) {
+  const basisPoints = Number(value ?? 0);
+  const whole = Math.floor(basisPoints / 100);
+  const fraction = basisPoints % 100;
+  if (!fraction) return String(whole);
+  return `${whole},${String(fraction).padStart(2, '0').replace(/0$/, '')}`;
+}
+
+function setMoneyInputAttributes(input) {
+  input.type = 'text';
+  input.inputMode = 'decimal';
+  input.autocomplete = 'off';
 }
 
 function createRequestId() {
@@ -4194,14 +4224,9 @@ function percentTextToBasisPoints(value) {
 function salesOptions() {
   const customerId = $('#sales-customer').value || null;
   const manualDiscounts = Object.entries(state.salesManualDiscounts)
-    .filter(([, value]) => value !== '' && Number(value) > 0)
-    .map(([productId, value]) => {
-      const valueBp = Number(value);
-      if (!Number.isSafeInteger(valueBp) || valueBp < 0 || valueBp > 10_000) {
-        throw new Error('validation.invalid_discount');
-      }
-      return { productId, discount: { kind: 'percent', valueBp } };
-    });
+    .filter(([, value]) => String(value).trim() !== '')
+    .map(([productId, value]) => ({ productId, discount: { kind: 'percent', valueBp: percentTextToBasisPoints(value) } }))
+    .filter(({ discount }) => discount.valueBp > 0);
   let checkDiscount = null;
   if (state.user?.permissions.discount_check === 1) {
     const value = $('#sales-check-discount-value').value.trim();
@@ -4209,7 +4234,7 @@ function salesOptions() {
       const kind = $('#sales-check-discount-kind').value;
       checkDiscount = kind === 'percent'
         ? { kind, valueBp: percentTextToBasisPoints(value) }
-        : { kind, amount: Number(value) };
+        : { kind, amount: moneyTextToTiyin(value, 'validation.invalid_discount') };
       if (kind === 'amount' &&
           (!Number.isSafeInteger(checkDiscount.amount) || checkDiscount.amount < 0)) {
         throw new Error('validation.invalid_discount');
@@ -4399,10 +4424,10 @@ function renderSalesCart() {
     const discountCell = document.createElement('td');
     if (canDiscount) {
       const discount = document.createElement('input');
-      discount.type = 'number';
-      discount.min = '0';
-      discount.max = '10000';
-      discount.step = '1';
+      discount.type = 'text';
+      discount.inputMode = 'decimal';
+      discount.autocomplete = 'off';
+      discount.placeholder = '0';
       discount.value = state.salesManualDiscounts[line.productId] ?? '';
       discount.className = 'sales-manual-discount';
       discount.setAttribute('aria-label', t('sales.manual_discount'));
@@ -4717,9 +4742,7 @@ function addPurchaseLine() {
   quantity.dataset.purchaseQty = 'true';
   quantity.setAttribute('aria-label', t('purchases.qty'));
   const unitCost = document.createElement('input');
-  unitCost.type = 'number';
-  unitCost.min = '0';
-  unitCost.step = '1';
+  setMoneyInputAttributes(unitCost);
   unitCost.required = true;
   unitCost.dataset.purchaseCost = 'true';
   unitCost.setAttribute('aria-label', t('purchases.unit_cost'));
@@ -4847,7 +4870,7 @@ function applyPurchaseImport() {
     const row = availableEmptyRows.shift() ?? (addPurchaseLine(), $('#purchase-lines').lastElementChild);
     row.querySelector('[data-purchase-product]').value = result.productId;
     row.querySelector('[data-purchase-qty]').value = result.qty;
-    row.querySelector('[data-purchase-cost]').value = result.unitCost;
+    row.querySelector('[data-purchase-cost]').value = tiyinToMoneyInput(result.unitCost);
   }
   state.purchaseImportApplied = true;
   $('#purchase-import-apply').disabled = true;
@@ -4961,7 +4984,7 @@ async function loadMovementHistory() {
         cell(formatQuantity(movement.qty)),
         cell(movement.document_number),
         cell(movement.user_name),
-        cell(movement.unit_cost === undefined ? '' : movement.unit_cost),
+        cell(movement.unit_cost === undefined || movement.unit_cost === null ? '' : formatMoney(movement.unit_cost)),
         cell(movement.note),
       );
       body.append(row);
@@ -5260,11 +5283,10 @@ async function editPermissions(user) {
       } else {
         input.dataset.permission = key;
         if (key.endsWith('_limit_bp')) {
-          input.type = 'number';
-          input.min = '0';
-          input.max = '10000';
-          input.step = '1';
-          input.value = String(values[key] ?? 0);
+          input.type = 'text';
+          input.inputMode = 'decimal';
+          input.autocomplete = 'off';
+          input.value = basisPointsToPercentInput(values[key]);
         } else {
           input.type = 'checkbox';
           input.checked = values[key] === 1;
@@ -5700,11 +5722,17 @@ $('#purchase-form').addEventListener('submit', async (event) => {
   }
   const formElement = event.currentTarget;
   const form = new FormData(formElement);
-  const lines = [...$('#purchase-lines').children].map((row) => ({
-    productId: row.querySelector('[data-purchase-product]').value,
-    qty: row.querySelector('[data-purchase-qty]').value,
-    unitCost: Number(row.querySelector('[data-purchase-cost]').value),
-  }));
+  let lines;
+  try {
+    lines = [...$('#purchase-lines').children].map((row) => ({
+      productId: row.querySelector('[data-purchase-product]').value,
+      qty: row.querySelector('[data-purchase-qty]').value,
+      unitCost: moneyTextToTiyin(row.querySelector('[data-purchase-cost]').value, 'validation.invalid_unit_cost'),
+    }));
+  } catch (error) {
+    message(error.message, 'error');
+    return;
+  }
   const submittedProductIds = new Set(lines.map((line) => line.productId));
   const productPriceUpdates = state.purchaseImportApplied && state.purchaseImportReport?.updateSalePrice
     ? state.purchaseImportReport.rows
@@ -5761,7 +5789,7 @@ $('#product-form').addEventListener('submit', async (event) => {
         sku: form.get('sku'),
         name: form.get('name'),
         unit,
-        base_price: Number(form.get('base_price')),
+        base_price: moneyTextToTiyin(form.get('base_price'), 'validation.invalid_unit_price'),
       }),
     });
     formElement.reset();
@@ -5876,7 +5904,9 @@ $('#save-permissions').addEventListener('click', async () => {
   try {
     const permissions = {};
     $('#permission-list').querySelectorAll('[data-permission]').forEach((input) => {
-      permissions[input.dataset.permission] = input.type === 'checkbox' ? Number(input.checked) : Number(input.value);
+      permissions[input.dataset.permission] = input.type === 'checkbox'
+        ? Number(input.checked)
+        : percentTextToBasisPoints(input.value.trim() || '0');
     });
     const pagePermissions = {};
     $('#permission-list').querySelectorAll('[data-page-permission]').forEach((input) => {
