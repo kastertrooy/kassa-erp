@@ -2,7 +2,7 @@ import { openDb } from '../db/connection';
 import { migrate } from '../db/migrate';
 import { ensureConfiguredAdmin } from '../modules/auth/service';
 import { createWebServer } from './app-server';
-import { CupsEscPosDriver } from '../modules/print/driver';
+import { createPrintDriver } from '../modules/print/driver';
 import { recoverInterruptedPrintJobs, startPrintWorker } from '../modules/print/service';
 import { startBackupScheduler } from '../modules/backup/service';
 import { getServerStartupUrls } from './connection-info';
@@ -46,12 +46,13 @@ async function main(): Promise<void> {
     }
     let stopPrintWorker: () => Promise<void>;
     if (printerName) {
-      stopPrintWorker = await startPrintWorker(db, new CupsEscPosDriver(printerName, printerMode));
-      console.log(`Очередь печати подключена к CUPS «${printerName}» (${printerMode}).`);
+      stopPrintWorker = await startPrintWorker(db, createPrintDriver(printerName, printerMode));
+      const spooler = process.platform === 'win32' ? 'принтеру Windows' : 'очереди CUPS';
+      console.log(`Очередь печати подключена к ${spooler} «${printerName}» (${printerMode}).`);
     } else {
       const recovered = recoverInterruptedPrintJobs(db);
       if (recovered > 0) console.warn(`После перезапуска ${recovered} заданий печати переведены в uncertain.`);
-      console.warn('Печать отключена: задайте PRINTER_NAME для очереди CUPS. Продажи продолжат сохраняться.');
+      console.warn('Печать отключена: задайте PRINTER_NAME (принтер Windows или очередь CUPS). Продажи продолжат сохраняться.');
       stopPrintWorker = async () => {};
     }
     const server = createWebServer(db, { printEnabled: Boolean(printerName) });
