@@ -41,7 +41,7 @@ Node.js 22 + TypeScript (ESM), SQLite через `better-sqlite3`, тесты `v
 - Коммиты небольшие и понятные, по-русски или по-английски, одно изменение на коммит.
 
 ## Команды
-`npm install` · `npm run migrate` · `npm run setup` · `npm test` · `npm run typecheck`
+`npm ci` · `npm run migrate` · `npm run setup` · `npm test` · `npm run typecheck`
 
 ## Формат ответа после работы
 1. Что сделано. 2. Какие файлы изменены. 3. Результат тестов. 4. Что владельцу проверить руками.
